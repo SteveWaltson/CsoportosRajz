@@ -21,6 +21,12 @@ turtle.end_fill()
 t.left(90)
 t.forward(200)
 
-
+turtle.fillcolor("red")
+turtle.begin_fill()
+t.right(30)
+t.forward(200)
+t.right(120)
+t.forward(200)
+turtle.end_fill()
 
 t.done()
